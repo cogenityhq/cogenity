@@ -160,9 +160,9 @@ installation updates through Homebrew after Cogenity verifies its install
 receipt, and a mise installation updates through mise; one recorded under
 another tool name is refused with the one command to run,
 `mise use -g github:cogenityhq/cogenity@latest`. An older Homebrew
-Formula installation moves to `~/.local/bin` and removes the Formula only
-after the replacement and the shell `PATH` pass their checks. A failed check
-waits one day before it retries; `cogenity doctor` shows the saved failure.
+Formula installation is refused; run `brew upgrade` to move it to the Cask.
+A failed check waits one day before it retries; `cogenity doctor` shows the
+saved failure.
 Set `COGENITY_UPDATE_CHECK=0` to disable update checks.
 
 ### Update recovery
@@ -174,7 +174,7 @@ curl -fsSL --max-redirs 0 https://cogenity.sh/install.sh | COGENITY_INSTALL_DIR=
 ```
 
 The installer verifies the download and keeps your accounts and settings.
-Homebrew and mise installations use `cogenity update`.
+Homebrew Cask and mise installations use `cogenity update`.
 
 ## What Cogenity stores
 
