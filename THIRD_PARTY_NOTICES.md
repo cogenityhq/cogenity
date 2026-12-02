@@ -4,11 +4,11 @@ The generated Cogenity executables contain these exact third-party packages.
 The release build checks the Bun metafile against this list before publication.
 
 - `@commander-js/extra-typings` 15.0.0
-- `@orpc/client` 1.15.0
-- `@orpc/contract` 1.15.0
-- `@orpc/shared` 1.15.0
-- `@orpc/standard-server` 1.15.0
-- `@orpc/standard-server-fetch` 1.15.0
+- `@orpc/client` 1.16.7
+- `@orpc/contract` 1.16.7
+- `@orpc/shared` 1.16.7
+- `@orpc/standard-server` 1.16.7
+- `@orpc/standard-server-fetch` 1.16.7
 - `@stablelib/binary` 2.0.1
 - `@stablelib/blake2b` 2.0.1
 - `@stablelib/chacha` 2.0.1
@@ -81,7 +81,7 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## oRPC 1.15.0
+## oRPC 1.16.7
 
 `@orpc/client`, `@orpc/contract`, `@orpc/shared`, `@orpc/standard-server`, and
 `@orpc/standard-server-fetch` are published from one repository under one
